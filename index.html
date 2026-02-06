@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="http://fonts.googleapis.com" />
+    <link rel="preconnect" href="http://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tarefas</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Lista de Tarefas</h1>
+      <button type="button">Tarefa +</button>
+    </header>
+
+    <form id="form-menu">
+      <h2>Inserir nova tarefa</h2>
+      <input
+        type="text"
+        id="new-task"
+        required
+        placeholder="Digite nova tarefa"
+      />
+      <input type="datetime-local" id="task-datetime" required />
+      <div class="form-actions">
+        <button type="submit">Salvar</button>
+        <button type="reset" id="reset-button">Cancelar</button>
+      </div>
+    </form>
+
+    <ol id="tasks-list"></ol>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

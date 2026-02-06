@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background-color: #5f27cd;
+  justify-content: center;
+  color: #fff;
+  padding: 16px 0;
+  display: flex;
+  border-bottom: 16px solid #341f97;
+  font-style: italic;
+}
+
+button {
+  margin-left: 16px;
+  background-color: #009432;
+  color: #fff;
+  padding: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  border: none;
+}
+
+button:hover {
+  background-color: #00a83a;
+}
+
+#form-menu {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #f1f2f6;
+  border-bottom: 1px solid #dcdde1;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-12px);
+  transition: max-height 0.35s ease, opacity 0.25s ease, transform 0.35s ease;
+}
+
+#form-menu.is-open {
+  max-height: 300px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#form-menu input {
+  padding: 10px;
+  border: 1px solid #ced6e0;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#form-menu button {
+  margin-left: 0;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#form-menu button[type="submit"] {
+  background-color: #0652dd;
+}
+
+#form-menu button[type="submit"]:hover {
+  background-color: #00a83a;
+}
+
+#form-menu button[type="reset"] {
+  background-color: #e84118;
+}
+
+#form-menu button[type="reset"]:hover {
+  background-color: #c23616;
+}
+
+ol {
+  list-style: decimal;
+  list-style-position: outside;
+  max-width: 640px;
+  margin: 24px auto;
+  padding: 0 16px 0 32px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #dcdde1;
+}
+
+.task-row {
+  display: grid;
+  grid-template-columns: 64px 1fr 140px;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+
+.task-toggle {
+  width: 18px;
+  height: 18px;
+}
+
+.task-text {
+  font-weight: 700;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.task-date {
+  font-size: 14px;
+  color: #57606f;
+  white-space: normal;
+}
+
+.task-delete {
+  background-color: #e84118;
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.task-edit {
+  background-color: #0652dd;
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+.task-item.is-completed .task-text {
+  text-decoration: line-through;
+  color: #7f8c8d;
+}
+
+.task-item.is-completed .task-date {
+  color: #7f8c8d;
+}
